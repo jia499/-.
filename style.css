@@ -235,3 +235,119 @@ button:hover {
     opacity: 0;
     pointer-events: none;
 }
+/* ROYAL INVITATION PAGE */
+
+.royal-invitation {
+    display: none;
+
+    width: min(100%, 420px);
+
+    padding: 45px 22px;
+
+    margin: 20px auto;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #3B0D10,
+            #210707
+        );
+
+    border: 2px solid #C5A45B;
+
+    outline: 1px solid #8F6B30;
+    outline-offset: -9px;
+
+    box-shadow:
+        0 0 35px rgba(212, 175, 103, 0.2);
+}
+
+
+/* SHOW INVITATION */
+
+.royal-invitation.show {
+    display: block;
+
+    animation: invitationAppear 1.5s ease;
+}
+
+
+/* TEXT DESIGN */
+
+.subtitle {
+    color: #D4AF67;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+}
+
+.royal-invitation h1 {
+    color: #E4C77E;
+
+    font-family: Georgia, serif;
+
+    font-size: 37px;
+
+    line-height: 1.4;
+
+    letter-spacing: 5px;
+
+    margin: 35px 0;
+}
+
+.gold-line {
+    width: 100px;
+    height: 1px;
+
+    background: #D4AF67;
+
+    margin: 25px auto;
+}
+
+.royal-invitation h2 {
+    color: #E4C77E;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+}
+
+.welcome-text {
+    color: #E9DCC4;
+
+    font-size: 14px;
+
+    line-height: 2;
+
+    margin: 25px 0;
+}
+
+.event-name {
+    color: #D4AF67;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    margin: 30px 0;
+}
+
+
+/* APPEAR ANIMATION */
+
+@keyframes invitationAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
