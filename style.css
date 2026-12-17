@@ -437,3 +437,6 @@ button:hover {
     object-fit: contain;
     display: block;
 }
+.envelope-title h1 {
+    font-size: 24px;
+}
