@@ -440,3 +440,44 @@ button:hover {
 .envelope-title h1 {
     font-size: 24px;
 }
+/* ROYAL OPEN INVITATION BUTTON */
+
+#openButton {
+    display: block;
+    margin: 35px auto 0;
+    padding: 15px 32px;
+
+    background: linear-gradient(
+        135deg,
+        #4b0715,
+        #790f25,
+        #4b0715
+    );
+
+    color: #f5dfb0;
+
+    border: 1px solid #d6b56f;
+    outline: 1px solid #d6b56f;
+    outline-offset: 5px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    letter-spacing: 3px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.35);
+
+    transition: all 0.4s ease;
+}
+
+#openButton:hover {
+    background: #a52b42;
+    color: #fff1cf;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(214,181,111,0.3);
+}
+
+#openButton:active {
+    transform: scale(0.96);
+}
