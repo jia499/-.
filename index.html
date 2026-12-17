@@ -3,68 +3,124 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport"
     content="width=device-width, initial-scale=1.0">
 
-    <title>Republic Korea</title>
+    <title>Republic of Korea | New Year</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap"
+    rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <main class="invitation">
+    <!-- ANIMATED STARS -->
+    <div id="stars"></div>
 
-        <!-- ENVELOPE -->
+    <!-- OPENING ENVELOPE -->
+    <main id="opening" class="opening">
 
         <div class="envelope">
 
-            <div class="letter">
-                <h1>REPUBLIC OF KOREA</h1>
-                <p>NEW YEAR CELEBRATION</p>
+            <div class="envelope-title">
+                A ROYAL INVITATION
+                <h1>Republic of Korea</h1>
             </div>
 
-            <div class="envelope-flap"></div>
-
-            <div class="envelope-body"></div>
+            <div class="lace lace-left"></div>
+            <div class="lace lace-right"></div>
 
             <div class="wax-seal">K</div>
 
         </div>
 
         <button id="openButton">
-            OPEN INVITATION
+            ✧ OPEN THE INVITATION ✧
         </button>
 
+    </main>
 
-        <!-- MAIN INVITATION -->
 
-        <section class="royal-invitation" id="invitation">
+    <!-- MAIN LETTER -->
+    <main id="letterPage" class="letter-page">
 
-            <p class="subtitle">
-                THE ROYAL NEW YEAR CELEBRATION
+        <article class="letter">
+
+            <div class="ornament top-left">❧</div>
+            <div class="ornament top-right">❧</div>
+            <div class="ornament bottom-left">❧</div>
+            <div class="ornament bottom-right">❧</div>
+
+            <div class="stamp">
+                <span>✿</span>
+                <small>REPUBLIC<br>OF KOREA</small>
+            </div>
+
+            <p class="letter-small">
+                A SPECIAL INVITATION
             </p>
 
-            <h1>REPUBLIC<br>OF KOREA</h1>
+            <h1 class="letter-heading">
+                Dear Guest,
+            </h1>
 
-            <div class="gold-line"></div>
+            <div class="separator">❦ ✧ ❦</div>
 
-            <h2>YOU ARE CORDIALLY INVITED</h2>
+            <p class="letter-text">
+                As the year comes to an end,
+                we warmly invite you to join us
+                in welcoming a beautiful new year.
 
-            <p class="welcome-text">
-                Та бүхнийг Бүгд Найрамдах Солонгос улсад
-                хүрэлцэн ирж бид бүхэнтэй хамт 
-                баяраа тэмдэглэж , нэг оройг хөнжилтэй 
-                өнгөрөөхийг урьж байна.
+                <br><br>
+
+                May this celebration bring
+                happiness, wonderful memories,
+                and new beginnings.
+
+                <br><br>
+
+                It would be our greatest pleasure
+                to celebrate this special occasion
+                together with you.
             </p>
 
-            <p class="event-name">
-                A NEW YEAR'S GATHERING
+            <div class="separator">✧ ❦ ✧</div>
+
+            <p class="signature">
+                With warm regards,
             </p>
+
+            <h2 class="signature-name">
+                Republic of Korea
+            </h2>
+
+            <p class="french">
+                BONNE ANNÉE
+            </p>
+
+            <div class="chandelier">♛</div>
+
+        </article>
+
+        <section class="event-section">
+
+            <p class="letter-small">THE CELEBRATION</p>
+
+            <h2>New Year's Eve 2027</h2>
+
+            <div class="separator">❦ ✧ ❦</div>
+
+            <p>DATE · 31 DECEMBER 2026</p>
+            <p>TIME · TO BE ANNOUNCED</p>
+            <p>VENUE · REPUBLIC OF KOREA</p>
 
             <button id="detailsButton">
-                VIEW CELEBRATION DETAILS
+                CONTINUE
             </button>
 
         </section>
