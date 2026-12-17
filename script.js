@@ -1,16 +1,30 @@
-// Find the envelope
-const envelope = document.querySelector(".envelope");
+const envelope =
+    document.querySelector(".envelope");
 
-// Find the button
-const openButton = document.querySelector("#openButton");
+const openButton =
+    document.querySelector("#openButton");
 
-// When the button is clicked
+const invitation =
+    document.querySelector("#invitation");
+
 openButton.addEventListener("click", function() {
 
-    // Open the envelope
     envelope.classList.add("open");
 
-    // Change button text
-    openButton.textContent = "INVITATION OPENED";
+    openButton.textContent =
+        "INVITATION OPENED";
+
+    openButton.disabled = true;
+
+    setTimeout(function() {
+
+        invitation.classList.add("show");
+
+        invitation.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+    }, 900);
 
 });
