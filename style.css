@@ -481,3 +481,43 @@ button:hover {
 #openButton:active {
     transform: scale(0.96);
 }
+/* LETTER PREVIEW */
+
+.letter-preview {
+    position: absolute;
+
+    width: 70%;
+    height: 75%;
+
+    left: 15%;
+    bottom: 0;
+
+    background: #f5ead5;
+
+    border: 2px solid #c9a66b;
+
+    z-index: 3;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 1s ease;
+}
+
+.letter-preview-content {
+    text-align: center;
+    color: #650d20;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.letter-preview-content p {
+    font-size: 19px;
+    letter-spacing: 3px;
+}
+
+.letter-preview-content small {
+    font-size: 12px;
+}
